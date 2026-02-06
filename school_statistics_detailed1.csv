@@ -1,0 +1,2 @@
+﻿SchoolID,School,Province,AcademicYear,ExamCenter,Total,Male,Female,Score >= 45,Male >= 45,Female >= 45,35 <= Score < 45,35 <= Male < 45,35 <= Female < 45,25 <= Score < 35,25 <= Male < 35,25 <= Female < 35,Score < 25,Male < 25,Female < 25
+01,Unknown,Unknown,Unknown,Unknown,9138,4416,4722,621,168,453,7653,3702,3951,745,499,246,119,47,72
